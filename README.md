@@ -1,2 +1,0 @@
-# Academic-portfolio
-academic profile
