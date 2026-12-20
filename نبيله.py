@@ -99,28 +99,68 @@ EXPERIENCE = [
 
 PUBLICATIONS = [
     {
+        "title": "The Effect of Applying Strategies of Deep Learning-Based Instructional Design in "
+                 "Enhancing Statistical Thinking of Primary Students in Jordan",
+        "authors": "Otoum, N. A. R.",
+        "year": "2026",
+        "venue": "Zenodo (in Arabic)",
+        "doi": "10.5281/zenodo.21244345",
+    },
+    {
+        "title": "Effectiveness of Applying Deep Learning Strategies on Developing Dimensions of Algebraic "
+                 "Proficiency within Adaptive Learning Systems (ALS) among 8th Grade Students in Jordan",
+        "authors": "Otoum, N. A.",
+        "year": "2026",
+        "venue": "International Journal of Social Science and Education Research Studies",
+        "doi": "10.5281/zenodo.19559474",
+    },
+    {
+        "title": "The Effectiveness of Intelligent Learning Systems (ILS) in Improving Algebraic "
+                 "Problem-Solving Skills among Secondary School Students in Jordan",
+        "authors": "Otoum, N. A.",
+        "year": "2026",
+        "venue": "In Arabic",
+        "doi": None,
+    },
+    {
+        "title": "Analyzing Mathematics Teachers' Performance According to the Domains of Algebraic Thinking "
+                 "in Light of Pedagogical Content Knowledge of Algebra",
+        "authors": "Al-Zoubi, A. M., & Otoum, N. A.",
+        "year": "2024",
+        "venue": "Journal of Educational and Human Sciences, (41), 185–206 (in Arabic)",
+        "doi": "10.33193/jeahs.41.2024.572",
+    },
+    {
         "title": "Improving Algebraic Thinking and Productive Desire among a Training Program "
                  "Based on (TPACK) Model in Jordan",
-        "venue": "Otoum, N., & Alzoubi, A. M. (2024). EIKI Journal of Effective Teaching Methods, 2(2)",
-        "link": "https://doi.org/10.59652/jetm.v2i2.172",
-    },
-    {
-        "title": "The Effectiveness of a Training Program Based on the TPACK Model in Improving "
-                 "the Algebraic Thinking of Middle-School Female Teachers",
-        "venue": "Jerash University Journal for Research and Studies (in Arabic)",
-        "link": None,
-    },
-    {
-        "title": "The Effect of a Training Program Based on the TPACK Model on Improving the "
-                 "Productive Disposition of Basic-Stage Female Teachers in Jordan",
-        "venue": "International Journal of Educational Sciences and Arts (in Arabic)",
-        "link": None,
+        "authors": "Otoum, N., & Alzoubi, A. M.",
+        "year": "2024",
+        "venue": "EIKI Journal of Effective Teaching Methods, 2(2)",
+        "doi": "10.59652/jetm.v2i2.172",
     },
     {
         "title": "The Effect of a Training Program Based on the TPACK Model on Improving the "
                  "Pedagogical Knowledge of Basic-Stage Female Teachers in Jordan",
-        "venue": "International Journal of Scientific Studies Publishing (in Arabic)",
-        "link": None,
+        "authors": "Al-Zoubi, A. M., & Otoum, N. A.",
+        "year": "2024",
+        "venue": "International Journal of Scientific Studies Publishing, 21(1), 68–90 (in Arabic)",
+        "doi": "10.62690/ijssp3",
+    },
+    {
+        "title": "The Effectiveness of a Training Program Based on the (TPACK) Model in Improving "
+                 "the Productive Desire Among Primary School Teachers in Jordan",
+        "authors": "Al-Zoabi, A., & Otoum, N.",
+        "year": "2024",
+        "venue": "International Journal of Educational Sciences and Arts, 3(2), 10–41",
+        "doi": "10.59992/ijesa.2024.v3n2p1",
+    },
+    {
+        "title": "The Effectiveness of a Training Program Based on the TPACK Model in Improving "
+                 "the Algebraic Thinking of Middle-School Female Teachers",
+        "authors": "Otoum, N. A.",
+        "year": "2023",
+        "venue": "Jerash University Journal for Research and Studies (in Arabic)",
+        "doi": None,
     },
 ]
 
@@ -180,9 +220,10 @@ with tabs[1]:
 with tabs[2]:
     for i, pub in enumerate(PUBLICATIONS, 1):
         st.markdown(f'<p class="item-title">{i}. {pub["title"]}</p>', unsafe_allow_html=True)
-        meta = pub["venue"]
-        if pub["link"]:
-            meta += f' · <a href="{pub["link"]}" target="_blank">{pub["link"]}</a>'
+        meta = f'{pub["authors"]} ({pub["year"]}). {pub["venue"]}'
+        if pub["doi"]:
+            url = f'https://doi.org/{pub["doi"]}'
+            meta += f' · <a href="{url}" target="_blank">doi:{pub["doi"]}</a>'
         st.markdown(f'<p class="item-meta">{meta}</p>', unsafe_allow_html=True)
 
 with tabs[3]:
