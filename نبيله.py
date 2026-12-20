@@ -101,7 +101,7 @@ PUBLICATIONS = [
     {
         "title": "Improving Algebraic Thinking and Productive Desire among a Training Program "
                  "Based on (TPACK) Model in Jordan",
-        "venue": "EIKI Journal of Effective Teaching Methods, 2(2)",
+        "venue": "Otoum, N., & Alzoubi, A. M. (2024). EIKI Journal of Effective Teaching Methods, 2(2)",
         "link": "https://doi.org/10.59652/jetm.v2i2.172",
     },
     {
