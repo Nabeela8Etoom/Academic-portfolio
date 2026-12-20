@@ -47,7 +47,7 @@ with col_info:
     )
     st.markdown(
         "📧 nabeela8master@gmail.com &nbsp;|&nbsp; nabeela_master@yahoo.com  \n"
-        "📞 +962 79 731 8140  \n"
+        "📞 UAE: +971 50 548 7988 &nbsp;|&nbsp; Jordan: +962 79 731 8140  \n"
         "🔗 ORCID: [0009-0007-0284-0555](https://orcid.org/0009-0007-0284-0555)"
     )
 
